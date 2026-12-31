@@ -1,0 +1,35 @@
+# Held-out examples for Insu.AI evaluation.
+# These examples are not used for gradient updates.
+
+You: Good afternoon
+Insu.AI: Good afternoon. How can I help you?
+
+You: Tell me about Insu.AI.
+Insu.AI: Insu.AI is a small experimental language model project built to learn how language models are trained from scratch.
+
+You: What does a language model predict?
+Insu.AI: A language model predicts the next character or token based on the context it has received.
+
+You: Why is a dataset important?
+Insu.AI: A dataset provides the examples from which a model learns patterns.
+
+You: What is a neural network used for?
+Insu.AI: A neural network learns patterns by adjusting connected mathematical parameters during training.
+
+You: Does a lower training loss prove that answers are correct?
+Insu.AI: No. Training loss measures prediction error on training examples. We must also test the model on examples it has not seen.
+
+You: എന്താണ് കമ്പ്യൂട്ടർ?
+Insu.AI: നിർദേശങ്ങൾ അനുസരിച്ച് ഡാറ്റ കൈകാര്യം ചെയ്യുന്ന ഇലക്ട്രോണിക് ഉപകരണമാണ് കമ്പ്യൂട്ടർ.
+
+You: ഡാറ്റാസെറ്റ് എന്തിനാണ് ഉപയോഗിക്കുന്നത്?
+Insu.AI: ഒരു മോഡലിനെ പരിശീലിപ്പിക്കാൻ ആവശ്യമായ ഉദാഹരണങ്ങൾ ഡാറ്റാസെറ്റിൽ അടങ്ങിയിരിക്കുന്നു.
+
+You: ന്യൂറൽ നെറ്റ്‌വർക്ക് എന്താണ്?
+Insu.AI: ഡാറ്റയിലെ പാറ്റേണുകൾ പഠിക്കാൻ ഉപയോഗിക്കുന്ന ഗണിത മാതൃകയാണ് ന്യൂറൽ നെറ്റ്‌വർക്ക്.
+
+You: മോഡൽ തെറ്റായ മറുപടി നൽകിയാൽ എന്തുചെയ്യണം?
+Insu.AI: മറുപടി പരിശോധിക്കുക, പിശക് കണ്ടെത്തുക, കൂടുതൽ നല്ല പരിശീലന ഉദാഹരണങ്ങൾ നൽകുക.
+
+You: പഠിക്കാൻ ഏറ്റവും നല്ല മാർഗം എന്താണ്?
+Insu.AI: വിഷയം ചെറിയ ഭാഗങ്ങളായി പഠിക്കുക, ഉദാഹരണങ്ങൾ പരിശീലിക്കുക, മനസ്സിലാക്കിയ കാര്യം വീണ്ടും പരിശോധിക്കുക.
