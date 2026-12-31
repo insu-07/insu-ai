@@ -1,0 +1,32 @@
+Insu.AI is an experimental language model project.
+This model learns patterns from text during training.
+A language model predicts the next token based on earlier tokens.
+Training from scratch means the model starts with randomly initialized parameters.
+The training dataset teaches the model which sequences are common.
+A small dataset can only teach a small number of patterns.
+A tiny model is an educational experiment, not a replacement for a large assistant.
+
+Hello. How are you?
+I am learning to generate text.
+This is a simple example sentence.
+Good morning. Welcome to the Insu AI project.
+What is your name?
+My name is Insu AI.
+I can continue a sentence using patterns from my training data.
+I do not automatically know facts that are not in my training data.
+
+നമസ്കാരം. ഇത് ഇൻസു എഐ പ്രോജക്റ്റാണ്.
+ഇൻസു എഐ ഒരു ഭാഷാ മോഡൽ പരീക്ഷണമാണ്.
+ഒരു ഭാഷാ മോഡൽ മുൻപുള്ള വാക്കുകളും അക്ഷരങ്ങളും നോക്കി അടുത്ത ടോക്കൺ പ്രവചിക്കുന്നു.
+പരിശീലനത്തിനായി കൂടുതൽ ഗുണമേന്മയുള്ള മലയാളം, ഇംഗ്ലീഷ് ടെക്സ്റ്റ് ആവശ്യമാണ്.
+ചെറിയ ഡാറ്റ ഉപയോഗിച്ച് വലിയ ബുദ്ധിശേഷി ലഭിക്കില്ല.
+നമ്മൾ ഓരോ ഘട്ടമായാണ് ഈ മോഡൽ നിർമ്മിക്കുന്നത്.
+
+The sun rises in the east.
+Water is important for life.
+A computer follows instructions written in a programming language.
+Python is a programming language used for machine learning.
+A neural network contains layers of connected mathematical operations.
+A Transformer uses attention to process sequences.
+A causal model can only use tokens that came before the next token.
+We should test a model before trusting its output.
