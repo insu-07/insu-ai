@@ -28,23 +28,29 @@ def main() -> None:
     model.eval()
 
     print("Insu.AI experimental model. Type /exit to stop.")
-    print("Note: quality depends entirely on the training text and training time.")
+    print("This is a small character-level model; replies may be inaccurate.")
     while True:
-        prompt = input("\nYou: ").strip()
-        if prompt == "/exit":
+        user_text = input("\nYou: ").strip()
+        if user_text == "/exit":
             break
-        if not prompt:
+        if not user_text:
             continue
+
+        prompt = f"You: {user_text}\nInsu.AI:"
         try:
             encoded = tokenizer.encode(prompt)
         except ValueError as error:
             print(f"Insu.AI: {error}")
             continue
+
+        # Keep only the most recent context if the prompt is longer than the model window.
+        encoded = encoded[-checkpoint["block_size"]:]
         context = torch.tensor([encoded], dtype=torch.long, device=device)
         with torch.no_grad():
-            output = model.generate(context, max_new_tokens=180, temperature=0.8)
+            output = model.generate(context, max_new_tokens=120, temperature=0.7)
         generated = tokenizer.decode(output[0].tolist())
-        print("Insu.AI:", generated[len(prompt):].strip())
+        answer = generated[len(prompt):].split("\nYou:", 1)[0].strip()
+        print("Insu.AI:", answer or "(No clear response generated.)")
 
 
 if __name__ == "__main__":
