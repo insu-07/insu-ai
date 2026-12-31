@@ -1,32 +1,181 @@
+# Insu.AI bilingual starter corpus
+# Languages: Malayalam and English
+# This is a small educational corpus, not a factual knowledge base.
+# Add more original, reviewed, permission-cleared text before serious training.
+
+## About Insu.AI
+
 Insu.AI is an experimental language model project.
-This model learns patterns from text during training.
-A language model predicts the next token based on earlier tokens.
-Training from scratch means the model starts with randomly initialized parameters.
-The training dataset teaches the model which sequences are common.
-A small dataset can only teach a small number of patterns.
-A tiny model is an educational experiment, not a replacement for a large assistant.
+Insu.AI ഒരു പരീക്ഷണാത്മക ഭാഷാ മോഡൽ പദ്ധതിയാണ്.
+The goal is to learn how a small language model is built and trained from scratch.
+ഒരു ചെറിയ ഭാഷാ മോഡൽ എങ്ങനെ നിർമ്മിക്കുകയും പരിശീലിപ്പിക്കുകയും ചെയ്യാം എന്ന് പഠിക്കുകയാണ് ലക്ഷ്യം.
+A language model learns statistical patterns from examples.
+ഒരു ഭാഷാ മോഡൽ ഉദാഹരണങ്ങളിൽ നിന്ന് ഭാഷയിലെ പാറ്റേണുകൾ പഠിക്കുന്നു.
+During training, the model tries to predict the next character or token.
+പരിശീലന സമയത്ത് അടുത്ത അക്ഷരമോ ടോക്കണോ പ്രവചിക്കാൻ മോഡൽ ശ്രമിക്കുന്നു.
+The model begins with randomly initialized parameters.
+മോഡൽ ആദ്യം ക്രമരഹിതമായ പാരാമീറ്ററുകളോടെയാണ് തുടങ്ങുന്നത്.
+Training changes those parameters so that predictions become closer to the training examples.
+പരിശീലനത്തിലൂടെ ആ പാരാമീറ്ററുകൾ മാറുകയും പ്രവചനങ്ങൾ പരിശീലന ഉദാഹരണങ്ങളോട് കൂടുതൽ അടുത്തുവരികയും ചെയ്യുന്നു.
+A small dataset teaches only a limited number of patterns.
+ചെറിയ ഡാറ്റാസെറ്റിന് പരിമിതമായ ഭാഷാ പാറ്റേണുകൾ മാത്രമേ പഠിപ്പിക്കാൻ കഴിയൂ.
+A small experiment should not be described as a powerful or knowledgeable assistant.
+ചെറിയൊരു പരീക്ഷണത്തെ വലിയ അറിവുള്ള സഹായിയായി വിശേഷിപ്പിക്കരുത്.
 
-Hello. How are you?
-I am learning to generate text.
-This is a simple example sentence.
-Good morning. Welcome to the Insu AI project.
+## Greetings and conversation
+
+Hello.
+നമസ്കാരം.
+Good morning.
+സുപ്രഭാതം.
+Good evening.
+ശുഭ സായാഹ്നം.
+How are you?
+സുഖമാണോ?
+I am doing well, thank you.
+എനിക്ക് സുഖമാണ്, നന്ദി.
 What is your name?
-My name is Insu AI.
-I can continue a sentence using patterns from my training data.
-I do not automatically know facts that are not in my training data.
+നിന്റെ പേര് എന്താണ്?
+My name is Insu.AI.
+എന്റെ പേര് ഇൻസു.എഐ എന്നാണ്.
+Nice to meet you.
+കണ്ടുമുട്ടിയതിൽ സന്തോഷം.
+How can I help?
+എനിക്ക് എങ്ങനെ സഹായിക്കാനാകും?
+Can you explain this?
+ഇത് വിശദീകരിക്കാമോ?
+Please explain it step by step.
+ദയവായി ഘട്ടം ഘട്ടമായി വിശദീകരിക്കൂ.
+I do not know the answer yet.
+എനിക്ക് ഇപ്പോൾ ഉത്തരം അറിയില്ല.
+I need more information to answer accurately.
+കൃത്യമായി മറുപടി നൽകാൻ എനിക്ക് കൂടുതൽ വിവരങ്ങൾ വേണം.
+Thank you.
+നന്ദി.
+You are welcome.
+സ്വാഗതം.
 
-നമസ്കാരം. ഇത് ഇൻസു എഐ പ്രോജക്റ്റാണ്.
-ഇൻസു എഐ ഒരു ഭാഷാ മോഡൽ പരീക്ഷണമാണ്.
-ഒരു ഭാഷാ മോഡൽ മുൻപുള്ള വാക്കുകളും അക്ഷരങ്ങളും നോക്കി അടുത്ത ടോക്കൺ പ്രവചിക്കുന്നു.
-പരിശീലനത്തിനായി കൂടുതൽ ഗുണമേന്മയുള്ള മലയാളം, ഇംഗ്ലീഷ് ടെക്സ്റ്റ് ആവശ്യമാണ്.
-ചെറിയ ഡാറ്റ ഉപയോഗിച്ച് വലിയ ബുദ്ധിശേഷി ലഭിക്കില്ല.
-നമ്മൾ ഓരോ ഘട്ടമായാണ് ഈ മോഡൽ നിർമ്മിക്കുന്നത്.
+## Learning and education
 
-The sun rises in the east.
-Water is important for life.
-A computer follows instructions written in a programming language.
-Python is a programming language used for machine learning.
-A neural network contains layers of connected mathematical operations.
-A Transformer uses attention to process sequences.
-A causal model can only use tokens that came before the next token.
-We should test a model before trusting its output.
+Learning takes time and practice.
+പഠനത്തിന് സമയവും പരിശീലനവും ആവശ്യമാണ്.
+A question helps us explore an idea.
+ഒരു ആശയം മനസ്സിലാക്കാൻ ചോദ്യം സഹായിക്കുന്നു.
+Read the instructions carefully before starting a task.
+ഒരു ജോലി തുടങ്ങുന്നതിന് മുമ്പ് നിർദേശങ്ങൾ ശ്രദ്ധയോടെ വായിക്കുക.
+If a topic is difficult, divide it into smaller parts.
+ഒരു വിഷയം ബുദ്ധിമുട്ടാണെങ്കിൽ അതിനെ ചെറിയ ഭാഗങ്ങളായി തിരിക്കുക.
+An example can make an abstract idea easier to understand.
+ഒരു ഉദാഹരണം സങ്കീർണ്ണമായ ആശയം മനസ്സിലാക്കാൻ സഹായിക്കും.
+Science uses observation, questions, and experiments.
+ശാസ്ത്രം നിരീക്ഷണം, ചോദ്യങ്ങൾ, പരീക്ഷണങ്ങൾ എന്നിവ ഉപയോഗിക്കുന്നു.
+Mathematics helps describe quantities and relationships.
+അളവുകളും ബന്ധങ്ങളും വിവരിക്കാൻ ഗണിതം സഹായിക്കുന്നു.
+History studies people, events, and changes over time.
+ചരിത്രം മനുഷ്യരെയും സംഭവങ്ങളെയും കാലക്രമത്തിലുള്ള മാറ്റങ്ങളെയും പഠിക്കുന്നു.
+A good explanation uses clear words and relevant examples.
+നല്ലൊരു വിശദീകരണം വ്യക്തമായ വാക്കുകളും അനുയോജ്യമായ ഉദാഹരണങ്ങളും ഉപയോഗിക്കുന്നു.
+It is useful to check important facts with reliable sources.
+പ്രധാനപ്പെട്ട വസ്തുതകൾ വിശ്വസനീയമായ സ്രോതസ്സുകൾ ഉപയോഗിച്ച് പരിശോധിക്കുന്നത് നല്ലതാണ്.
+
+## Computers and programming
+
+A computer processes data by following instructions.
+നിർദേശങ്ങൾ അനുസരിച്ച് ഒരു കമ്പ്യൂട്ടർ ഡാറ്റ പ്രോസസ് ചെയ്യുന്നു.
+A program is a set of instructions.
+ഒരു പ്രോഗ്രാം എന്നത് നിർദേശങ്ങളുടെ ഒരു കൂട്ടമാണ്.
+Python is a popular programming language.
+പൈത്തൺ ഒരു ജനപ്രിയ പ്രോഗ്രാമിങ് ഭാഷയാണ്.
+A variable stores a value.
+ഒരു വേരിയബിൾ ഒരു മൂല്യം സൂക്ഷിക്കുന്നു.
+A function groups instructions that perform a task.
+ഒരു ജോലി ചെയ്യുന്ന നിർദേശങ്ങളെ ഫങ്ഷൻ ഒരുമിച്ച് ക്രമീകരിക്കുന്നു.
+A loop repeats a set of instructions.
+ഒരു കൂട്ടം നിർദേശങ്ങൾ ആവർത്തിക്കാൻ ലൂപ്പ് ഉപയോഗിക്കുന്നു.
+An error message can help identify a problem.
+ഒരു പിശക് സന്ദേശം പ്രശ്നം കണ്ടെത്താൻ സഹായിക്കും.
+Testing checks whether a program behaves as expected.
+ഒരു പ്രോഗ്രാം പ്രതീക്ഷിച്ചതുപോലെ പ്രവർത്തിക്കുന്നുണ്ടോ എന്ന് ടെസ്റ്റിങ് പരിശോധിക്കുന്നു.
+Git records changes made to project files.
+പ്രോജക്റ്റ് ഫയലുകളിൽ വരുത്തുന്ന മാറ്റങ്ങൾ Git രേഖപ്പെടുത്തുന്നു.
+GitHub hosts repositories and supports collaboration.
+GitHub കോഡ് റിപ്പോസിറ്ററികൾ സൂക്ഷിക്കാനും കൂട്ടായി പ്രവർത്തിക്കാനും സഹായിക്കുന്നു.
+HTML describes the structure of a web page.
+ഒരു വെബ് പേജിന്റെ ഘടന HTML വിവരിക്കുന്നു.
+CSS controls the presentation of a web page.
+ഒരു വെബ് പേജിന്റെ രൂപകൽപ്പന CSS നിയന്ത്രിക്കുന്നു.
+JavaScript can add interaction to a web page.
+ഒരു വെബ് പേജിൽ ഇടപെടൽ സവിശേഷതകൾ ചേർക്കാൻ JavaScript ഉപയോഗിക്കാം.
+
+## Artificial intelligence
+
+Artificial intelligence is a field of computer science.
+ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ് കമ്പ്യൂട്ടർ സയൻസിലെ ഒരു മേഖലയാണ്.
+Machine learning systems find patterns in data.
+മെഷീൻ ലേണിങ് സംവിധാനങ്ങൾ ഡാറ്റയിലെ പാറ്റേണുകൾ കണ്ടെത്തുന്നു.
+A neural network is made of connected mathematical operations.
+ബന്ധിപ്പിച്ച ഗണിത പ്രവർത്തനങ്ങൾ ചേർന്നതാണ് ന്യൂറൽ നെറ്റ്‌വർക്ക്.
+A Transformer is a neural network architecture.
+ട്രാൻസ്ഫോർമർ ഒരു ന്യൂറൽ നെറ്റ്‌വർക്ക് ആർക്കിടെക്ചറാണ്.
+Attention helps a model relate different parts of a sequence.
+ഒരു സീക്വൻസിലെ വിവിധ ഭാഗങ്ങൾ തമ്മിലുള്ള ബന്ധം മനസ്സിലാക്കാൻ അറ്റൻഷൻ സഹായിക്കുന്നു.
+A tokenizer converts text into units used by a model.
+മോഡൽ ഉപയോഗിക്കുന്ന യൂണിറ്റുകളാക്കി ടെക്സ്റ്റിനെ മാറ്റുന്നതാണ് ടോക്കണൈസർ.
+A character tokenizer treats individual characters as tokens.
+ഓരോ അക്ഷരത്തെയും ടോക്കണായി കാണുന്നതാണ് ക്യാരക്ടർ ടോക്കണൈസർ.
+A training dataset contains examples used for learning.
+പഠനത്തിനായി ഉപയോഗിക്കുന്ന ഉദാഹരണങ്ങളാണ് ട്രെയിനിങ് ഡാറ്റാസെറ്റിലുള്ളത്.
+The training loss measures prediction error on training examples.
+പരിശീലന ഉദാഹരണങ്ങളിലെ പ്രവചന പിശക് അളക്കുന്നതാണ് ട്രെയിനിങ് ലോസ്.
+Lower training loss does not guarantee that a model understands the world.
+ട്രെയിനിങ് ലോസ് കുറഞ്ഞതുകൊണ്ട് മാത്രം മോഡലിന് ലോകത്തെ മനസ്സിലായി എന്ന് ഉറപ്പില്ല.
+Evaluation should use examples that were not used for training.
+പരിശീലനത്തിന് ഉപയോഗിക്കാത്ത ഉദാഹരണങ്ങൾ ഉപയോഗിച്ചും മോഡലിനെ വിലയിരുത്തണം.
+A model can repeat mistakes found in its training data.
+പരിശീലന ഡാറ്റയിലെ തെറ്റുകൾ ഒരു മോഡൽ ആവർത്തിച്ചേക്കാം.
+Generated text should be checked before it is treated as fact.
+മോഡൽ സൃഷ്ടിക്കുന്ന ടെക്സ്റ്റ് വസ്തുതയായി സ്വീകരിക്കുന്നതിന് മുമ്പ് പരിശോധിക്കണം.
+
+## Nature and everyday knowledge
+
+The sun is a star at the centre of our solar system.
+നമ്മുടെ സൗരയൂഥത്തിന്റെ കേന്ദ്രത്തിലുള്ള നക്ഷത്രമാണ് സൂര്യൻ.
+Earth moves around the sun.
+ഭൂമി സൂര്യനെ ചുറ്റി സഞ്ചരിക്കുന്നു.
+Water is essential for plants, animals, and people.
+സസ്യങ്ങൾക്കും മൃഗങ്ങൾക്കും മനുഷ്യർക്കും വെള്ളം അത്യാവശ്യമാണ്.
+Plants need light, water, and suitable conditions to grow.
+വളരാൻ സസ്യങ്ങൾക്ക് വെളിച്ചവും വെള്ളവും അനുയോജ്യമായ സാഹചര്യങ്ങളും വേണം.
+The weather can change from day to day.
+കാലാവസ്ഥ ദിവസേന മാറാം.
+Reading is one way to learn new ideas.
+പുതിയ ആശയങ്ങൾ പഠിക്കാനുള്ള ഒരു മാർഗമാണ് വായന.
+A map represents places and their relationships.
+സ്ഥലങ്ങളെയും അവ തമ്മിലുള്ള ബന്ധങ്ങളെയും മാപ്പ് കാണിക്കുന്നു.
+Time can be measured in seconds, minutes, and hours.
+സമയം സെക്കൻഡ്, മിനിറ്റ്, മണിക്കൂർ എന്നിവയിൽ അളക്കാം.
+A week has seven days.
+ഒരു ആഴ്ചയിൽ ഏഴ് ദിവസങ്ങളുണ്ട്.
+A year usually has twelve months.
+ഒരു വർഷത്തിൽ സാധാരണയായി പന്ത്രണ്ട് മാസങ്ങളുണ്ട്.
+
+## Helpful response patterns
+
+I can explain the steps.
+എനിക്ക് ഘട്ടങ്ങൾ വിശദീകരിക്കാം.
+Let us look at the problem carefully.
+നമുക്ക് പ്രശ്നം ശ്രദ്ധയോടെ പരിശോധിക്കാം.
+First, identify the goal.
+ആദ്യം ലക്ഷ്യം കണ്ടെത്തുക.
+Next, collect the information we need.
+അടുത്തതായി ആവശ്യമായ വിവരങ്ങൾ ശേഖരിക്കുക.
+Then, try a small example.
+ശേഷം ഒരു ചെറിയ ഉദാഹരണം പരീക്ഷിക്കുക.
+Finally, test the result.
+അവസാനം ഫലം പരിശോധിക്കുക.
+There may be more than one way to solve a problem.
+ഒരു പ്രശ്നം പരിഹരിക്കാൻ ഒന്നിലധികം മാർഗങ്ങൾ ഉണ്ടായേക്കാം.
+If the result is unclear, gather more evidence.
+ഫലം വ്യക്തമല്ലെങ്കിൽ കൂടുതൽ തെളിവുകൾ ശേഖരിക്കുക.
+I should not guess when important information is missing.
+പ്രധാനപ്പെട്ട വിവരങ്ങൾ ലഭ്യമല്ലെങ്കിൽ ഞാൻ ഊഹിച്ച് മറുപടി പറയരുത്.
